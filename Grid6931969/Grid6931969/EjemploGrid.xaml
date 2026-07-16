@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Grid6931969.EjemploGrid"
+             Title="EjemploGrid">
+    <VerticalStackLayout Padding="20">
+        <Label Text="Ejercicio: Investiga como utilizar Height y Grid.ColumnSpan para crear el siguiente ejercicio"
+           FontSize="18"
+           TextColor="Black"
+           Margin="0,0,0,10" />
+
+        <Grid RowSpacing="6" ColumnSpacing="6">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="100" />
+                <RowDefinition Height="100" />
+                <RowDefinition Height="100" />
+                <RowDefinition Height="100" />
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <Button Text="0,0" Grid.Row="0" Grid.Column="0" BackgroundColor="#F26A41" CornerRadius="10" />
+            <Button Text="0,1" Grid.Row="0" Grid.Column="1" BackgroundColor="#48A1EE" CornerRadius="10" />
+
+            <Button Text="1,0" Grid.Row="1" Grid.Column="0" BackgroundColor="#299D6D" CornerRadius="10" />
+            <Button Text="1,1" Grid.Row="1" Grid.Column="1" BackgroundColor="#ABB75D" CornerRadius="10" />
+
+            <Button Text="Boton" 
+                Grid.Row="2" 
+                Grid.Column="0" 
+                Grid.ColumnSpan="2" 
+                BackgroundColor="#C5D142" 
+                CornerRadius="10" />
+
+            <Button Text="Indel" 
+                Grid.Row="3" 
+                Grid.Column="0" 
+                Grid.ColumnSpan="2" 
+                BackgroundColor="#48A1EE" 
+                CornerRadius="10" />
+        </Grid>
+    </VerticalStackLayout>
+</ContentPage>
